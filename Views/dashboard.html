@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Resources/css/dashboard.css">
+    <title>Inicio</title>
+</head>
+<body>
+    <header>
+        <h3 class="txt-welcome">Buen dia <span id="userName"></span></h3>
+        <img src="./Resources/img/cliente.png" alt="" class="image">
+    </header>
+    <div class="father">
+        <div class="left">
+            <h1 class="texto">Total del saldo</h1>
+            <p class="money"><span id="totalBalance"></span></p>
+            <a href="./welcome.html">Salir</a>
+        </div>
+        <div class="right">
+            <h1 class="texto">Transacciones recientes</h1>
+            
+            <div class="transaccion">
+                <img src="./Resources/img/davivienda.png" class="icono">
+                <span class="descripcion">Consignación Juan</span>
+                <img src="./Resources/img/abajo.png" class="flecha">
+                <span class="monto positivo">+370.000</span>
+            </div>
+
+            <div class="transaccion">
+                <img src="./Resources/img/falabella.png" class="icono">
+                <span class="descripcion">Compra de calzado</span>
+                <img src="./Resources/img/arriba.png" class="flecha">
+                <span class="monto negativo">-250.000</span>
+            </div>
+
+            <div class="transaccion">
+                <img src="./Resources/img/betplay.png" class="icono">
+                <span class="descripcion">Apuesta fútbol</span>
+                <img src="./Resources/img/abajo.png" class="flecha">
+                <span class="monto positivo">+450.000</span>
+            </div>
+
+        </div>
+    </div>
+    <script src="./Resources/js/dashboard.js"></script>
+</body>
+</html>

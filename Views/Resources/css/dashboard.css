@@ -1,0 +1,172 @@
+body{
+        background: linear-gradient(135deg, #5d2323 0%, #7c3a3a 25%, #9b5a5a 50%, #ab6b6b 75%, #b87c7c 100%);
+
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.father{
+    display: flex;
+    flex-direction: row;
+    min-height: 84vh;
+
+}
+.left{
+    display: flex;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+
+}
+.right{
+    display: flex;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.image{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    justify-content: end;
+}
+.listas{
+    display: flex;
+    flex-direction: row;
+}
+.texto{
+    font-size: 30px;
+    color: white;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.txt-welcome{
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.money{
+    font-size: 50px;
+    color: white;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.item2{
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    list-style-image: url(../img/davivienda.png);
+
+}
+.item3{
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+        list-style-image: url(../img/falabella.png);
+
+
+}
+.item4{
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    list-style-image: url(../img/abajo.png);
+
+}
+.item5{
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    list-style-image: url(../img/arriba.png);
+
+
+}
+.item6{
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    list-style-image: url(../img/abajo.png);
+
+}
+.item1{
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+        list-style-image: url(../img/betplay.png);
+
+
+}
+.left a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 30px;
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid white;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin-top: 30px;
+        }
+
+        .left a:hover {
+            background: white;
+            color: #8B2635;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+.transaccion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255,255,255,0.2);
+    padding: 10px 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    width: 400px;
+}
+
+.icono {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+.descripcion {
+    flex: 1;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
+
+.flecha {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+}
+
+.monto {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.positivo {
+    color: green;
+}
+
+.negativo {
+    color: red;
+}
+

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Resources/css/validar.css">
+    <title>Verificación</title>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <div class="avatar">
+                    <img src="./Resources/img/imagen02.png" alt="Avatar" class="avatar-img">
+                </div>
+                <h1 class="greeting">¡Hola <span id="userName"></span>!!!</h1>
+            </div>
+
+            <div class="verification-section">
+                <p class="instruction">Digite el Código de verificación</p>
+                
+                <div class="code-container">
+                    <input type="text" class="code-input" maxlength="1" id="input1">
+                    <input type="text" class="code-input" maxlength="1" id="input2">
+                    <input type="text" class="code-input" maxlength="1" id="input3">
+                    <input type="text" class="code-input" maxlength="1" id="input4">
+                    <input type="text" class="code-input" maxlength="1" id="input5">
+                </div>
+
+                <button class="btn-next" id="validateBtn">Siguiente</button>
+                
+                <p class="get-new-code">
+                    <a href="./codigo.html" id="newCodeLink">Obtener nuevo Código</a>
+                </p>
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="./Resources/js/validar.js"></script>
+</body>
+</html>
